@@ -41,7 +41,7 @@ namespace APIVerve.API.EVChargingStations
         public string State { get; set; }
 
         /// <summary>
-        /// Search radius in kilometres, up to 80
+        /// Search radius in kilometres, up to 80; free plans are capped at 25 km
         /// </summary>
         [JsonProperty("radius")]
         public double? Radius { get; set; }
@@ -83,7 +83,7 @@ namespace APIVerve.API.EVChargingStations
         public string Status { get; set; }
 
         /// <summary>
-        /// Maximum number of stations to return, 1-100
+        /// Maximum number of stations to return, 1-100; free plans get up to 10
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
