@@ -54,14 +54,14 @@ final _formatPatterns = {
 /// * [zip] - US ZIP code or Canadian postal code to search around [maxLength: 10]
 /// * [city] - City to search around, with state [maxLength: 60]
 /// * [state] - Two-letter US state or Canadian province code, with city [maxLength: 2]
-/// * [radius] - Search radius in kilometres, up to 80 [min: 0.1, max: 80]
+/// * [radius] - Search radius in kilometres, up to 80; free plans are capped at 25 km [min: 0.1, max: 80]
 /// * [connector] - Only stations with one of these connectors, comma-separated: j1772, ccs, chademo, nacs, nema515, nema520, nema1450, mcs [maxLength: 60]
 /// * [network] - Only stations on a network whose name contains this, for example Tesla, ChargePoint or Electrify America [maxLength: 60]
 /// * [level] - Only stations with ports at this charging level
 /// * [fastOnly] - Only stations with DC fast charging
 /// * [access] - Public stations (default), private ones, or all
 /// * [status] - Open stations (default), planned, temporarily unavailable, or all
-/// * [limit] - Maximum number of stations to return, 1-100 [min: 1, max: 100]
+/// * [limit] - Maximum number of stations to return, 1-100; free plans get up to 10 [min: 1, max: 100]
 class EvchargingstationsClient {
   final String apiKey;
   final String baseUrl;
